@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WCUE LED: play light shows from any screen</title>
-<meta name="description" content="WCUE LED is a free, open-source app to make and play light shows on stage lights and LED screens. For Windows, Android and the browser.">
+<meta name="description" content="WCUE LED is a free, open-source app to make and play light shows on moving heads, stage lights and pixel screens. For Windows, Android and the browser.">
 <meta name="theme-color" content="#0e1116">
 <meta property="og:title" content="WCUE LED">
 <meta property="og:description" content="Make and play light shows from your phone, tablet or laptop. Free and open source.">
@@ -27,37 +27,35 @@
 
 <main id="main">
 <section class="hero">
+  <canvas id="light" aria-hidden="true"></canvas>
   <div class="intro">
-    <h1>Run your light show from any screen</h1>
-    <p>WCUE LED is a free app to make and play shows on stage lights and LED screens. It runs on Windows, on Android and in the browser.</p>
+    <h1>Light control, on any screen</h1>
+    <p>Moving heads, stage lights and pixel screens in one show. Free and open source, for Windows, Android and the browser.</p>
+    <p class="act"><a class="btn" href="#get">Get the app</a> <a class="quiet" href="#why">See what it does</a></p>
   </div>
-
-  <div class="rig">
-    <canvas id="stage" role="img" aria-label="A drawn stage with eight moving lights, a row of floor lights and an LED screen. The buttons below change it."></canvas>
-    <div class="desk" id="desk">
-      <div class="row" role="group" aria-label="Colour" data-k="colour"></div>
-      <div class="row" role="group" aria-label="Effect" data-k="fx"></div>
-      <div class="row" role="group" aria-label="Movement" data-k="move"></div>
-      <div class="master">
-        <label for="level">Intensity</label>
-        <input id="level" type="range" min="0" max="100" value="100">
-        <button id="dark" type="button" aria-pressed="false">BLACKOUT</button>
-      </div>
-    </div>
-    <noscript><p class="note">The stage needs JavaScript to light up.</p></noscript>
-  </div>
-  <p class="note">Go on, press something. This little stage only imitates the app; the real screens are below.</p>
+  <img class="device" src="assets/img/play.webp" width="1920" height="1200" alt="The WCUE LED app: a grid of named buttons such as Blue, Sunset, Sparkle and Drums, with eight knobs, faders and flash buttons below.">
 </section>
 
-<section class="band white" id="app">
+<section class="band white why" id="why">
   <div class="wrap">
-    <h2>One button for every look</h2>
-    <p class="lead">Each tile is a playback: a colour, an effect, a position or a whole list of cues. Press it and the lights follow. A page holds 64 of them, with faders and speed knobs underneath.</p>
-    <div class="screens">
-      <img class="wide" src="assets/img/play.webp" width="1920" height="1200" alt="The playback page: a grid of named tiles such as Blue, Sunset, Sparkle and Drums, with eight knobs, faders and flash buttons below.">
-      <img class="tall" src="assets/img/phone.webp" width="780" height="1560" loading="lazy" alt="The same playback page on a phone.">
+    <h2>WLED is great for pixel shows. Real moving heads are another story.</h2>
+    <p class="lead">That’s what we solved. WCUE LED runs WLED’s effects on your pixel screens and gives your moving heads the control they need, in the same show and from the same button.</p>
+    <div class="pair">
+      <div><h3>Pixel screens</h3><p>WLED’s 1D, 2D and sound effects on LED strips and matrices, with segments, palettes and a live preview.</p></div>
+      <div><h3>Moving heads and other lights</h3><p>Pan and tilt with stored positions, movement effects, gobos, prisms, zoom and colour wheels, all in cues with their own timing.</p></div>
     </div>
   </div>
+</section>
+
+<section class="band pale" id="app">
+  <div class="wrap"><div class="shot one">
+    <div>
+      <h2>One button for every look</h2>
+      <p>Each tile is a playback: a colour, an effect, a position or a whole list of cues. Press it and the lights follow.</p>
+      <p>A page holds 64 of them, with faders and speed knobs underneath. The same page works on a phone, a tablet and a laptop.</p>
+    </div>
+    <img class="tall" src="assets/img/phone.webp" width="780" height="1560" loading="lazy" alt="The same page on a phone.">
+  </div></div>
 </section>
 
 <section class="band dark">
@@ -93,9 +91,9 @@
   </div>
 </section>
 
-<section class="band blue">
+<section class="band facts-band">
   <div class="wrap">
-    <h2>Made for the person at the desk, and for everyone else</h2>
+    <h2>Ready for the venue</h2>
     <dl class="facts">
       <div><dt>2,298 lights known</dt><dd>The built-in library covers 212 makers. Is yours missing? Import its GDTF file.</dd></div>
       <div><dt>No box needed to start</dt><dd>The Windows and Android apps have a box built in, so you can make a show at home and load it on the real one later.</dd></div>
@@ -131,7 +129,7 @@
   </div>
 </section>
 
-<section class="band amber" id="get">
+<section class="band get" id="get">
   <div class="wrap">
     <h2>Get WCUE LED</h2>
     <p class="lead">It’s free. Pick the file for your device on the download page.</p>
@@ -151,6 +149,6 @@
     <p><a href="https://github.com/tobios123/wcue/issues">Report a problem</a></p>
   </div>
 </footer>
-<script src="assets/stage.js"></script>
+<script src="assets/light.js"></script>
 </body>
 </html>

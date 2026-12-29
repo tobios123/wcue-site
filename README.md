@@ -7,6 +7,6 @@ HTML, CSS and JavaScript, no build step. Open `index.html` to see it.
 |---|---|
 | `index.html` | the page |
 | `assets/style.css` | the look |
-| `assets/stage.js` | the small stage at the top that visitors can play |
+| `assets/light.js` | the hazy light behind the app at the top (WebGL) |
 | `assets/img/` | the logo and screenshots of the app 2.1.6 with a made-up demo show |
 | `assets/fonts/` | Montserrat and Figtree (SIL Open Font License) |
