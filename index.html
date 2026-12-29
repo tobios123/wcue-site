@@ -42,8 +42,8 @@
     <h2>WLED is great for pixel shows. Real moving heads are another story.</h2>
     <p class="lead">That’s what we solved. WCUE LED runs WLED’s effects on your pixel screens and gives your moving heads the control they need, in the same show and from the same button. Think of it as a cross between WLED and Cuety: the pixel effects of one, the tap-and-play light control of the other.</p>
     <div class="pair">
-      <div><h3>Pixel screens</h3><p>WLED’s 1D, 2D and sound effects on LED strips and matrices, with segments, palettes and a live preview.</p></div>
-      <div><h3>Moving heads and other lights</h3><p>Pan and tilt with stored positions, movement effects, gobos, prisms, zoom and colour wheels, all in cues with their own timing.</p></div>
+      <div><h3>Coming from WLED?</h3><p>Its effects, palettes and segments are all here. New for you are moving heads and other stage lights, with stored positions, gobos, prisms, zoom and cues with their own timing.</p></div>
+      <div><h3>Coming from Cuety?</h3><p>Playbacks, cues and flash buttons work as you’d expect. New for you are LED strips and screens, with WLED’s 1D, 2D and sound effects. <a href="#screens">See how you set one up</a>.</p></div>
     </div>
   </div>
 </section>
@@ -75,14 +75,21 @@
       </div>
       <img src="assets/img/effects.webp" width="1920" height="1200" loading="lazy" alt="The effects page: a searchable grid of effects, with one effect chosen and its controls on the right.">
     </div>
-    <div class="shot">
+    <div class="shot" id="screens">
+      <div>
+        <h2>Set up an LED screen in the app</h2>
+        <p>Choose your LED type and panels, check the wiring order and split the screen into segments, as in WLED. The screen then joins your show as one light, or as one light per segment.</p>
+      </div>
+      <img src="assets/img/screen.webp" width="1920" height="1200" loading="lazy" alt="The LED screen page: a 64 by 16 screen split into four coloured segments, with a list of their names, sizes and options.">
+    </div>
+    <div class="shot flip">
       <div>
         <h2>Colours that match across lights</h2>
         <p>Pick a colour once and each light mixes it with what it has: RGB, white, amber, UV or a colour wheel. The page shows what every light is really sending.</p>
       </div>
       <img src="assets/img/colour.webp" width="1920" height="1200" loading="lazy" alt="The colour page with a colour wheel, faders, the result per light and a list of palettes.">
     </div>
-    <div class="shot flip">
+    <div class="shot">
       <div>
         <h2>Aim once, use it everywhere</h2>
         <p>Store where your moving heads point, such as the stage, the drums or the crowd, and call it back in any cue. Add a circle, an eight or a ballyhoo on top.</p>
@@ -163,21 +170,41 @@
     <table class="compare">
       <thead><tr><td></td><th scope="col">WCUE LED</th><th scope="col">Cuety with LPU-2</th></tr></thead>
       <tbody>
+        <tr class="group"><th scope="rowgroup" colspan="3">Size</th></tr>
         <tr><th scope="row">DMX outputs</th><td>2</td><td>1</td></tr>
         <tr><th scope="row">Universes</th><td>4</td><td>1</td></tr>
         <tr><th scope="row">Fixtures</th><td>64 a page, up to 10 pages</td><td>64</td></tr>
         <tr><th scope="row">Playbacks</th><td>64 a page, up to 10 pages</td><td>64</td></tr>
-        <tr><th scope="row">Live editing</th><td>Coming soon</td><td>Not listed</td></tr>
+      </tbody>
+      <tbody>
+        <tr class="group"><th scope="rowgroup" colspan="3">Making a show</th></tr>
+        <tr><th scope="row">Fixture groups</th><td>Yes</td><td>Not listed</td></tr>
+        <tr><th scope="row">Stored positions</th><td>Yes</td><td>Not listed</td></tr>
+        <tr><th scope="row">Colour palettes</th><td>73 from WLED, plus your own</td><td>Not listed</td></tr>
+        <tr><th scope="row">Colour and gobo wheels</th><td>Up to two of each, with a button for every colour and gobo</td><td>One of each, more through custom faders</td></tr>
+        <tr><th scope="row">Map of your lights</th><td>Yes, and effects can run across it</td><td>Not listed</td></tr>
+        <tr><th scope="row">Live editing</th><td>Coming soon</td><td>No</td></tr>
+        <tr><th scope="row">Work without the hardware</th><td>Yes, in the Windows and Android apps</td><td>No, connect an LPU first</td></tr>
+      </tbody>
+      <tbody>
+        <tr class="group"><th scope="rowgroup" colspan="3">Playing it</th></tr>
+        <tr><th scope="row">LED screens</th><td>Yes, with WLED’s 1D and 2D effects</td><td>Not listed</td></tr>
+        <tr><th scope="row">Reacting to sound</th><td>Yes</td><td>Not listed</td></tr>
+        <tr><th scope="row">Playbacks that switch each other off</th><td>10 groups, across all pages</td><td>Within one bank</td></tr>
+        <tr><th scope="row">User and developer mode</th><td>Yes, with a PIN if you like</td><td>A separate remote app</td></tr>
+      </tbody>
+      <tbody>
+        <tr class="group"><th scope="rowgroup" colspan="3">Connecting</th></tr>
         <tr><th scope="row">RDM</th><td>Yes</td><td>Not listed</td></tr>
-        <tr><th scope="row">LED screens</th><td>Yes, with WLED’s 1D, 2D and sound effects</td><td>Not listed</td></tr>
         <tr><th scope="row">Art-Net and sACN out</th><td>Yes</td><td>Yes</td></tr>
-        <tr><th scope="row">Fixture library</th><td>2,298 lights, still growing</td><td>More than 5,000 files</td></tr>
-        <tr><th scope="row">Apps</th><td>Windows, Android and any browser. Linux is coming soon.</td><td>iOS, Android, Windows, macOS and Ubuntu</td></tr>
         <tr><th scope="row">Control from other systems</th><td>Art-Net, sACN and an open protocol. MIDI is coming soon.</td><td>OSC, TCP, UDP and HTTP</td></tr>
+        <tr><th scope="row">Fixture library</th><td>2,298 lights, still growing</td><td>More than 5,000 files</td></tr>
+        <tr><th scope="row">Adding your own fixtures</th><td>Import a GDTF file</td><td>Make a file in vBuilder</td></tr>
+        <tr><th scope="row">Apps</th><td>Windows, Android and any browser. Linux is coming soon.</td><td>iOS, Android, Windows, macOS and Ubuntu</td></tr>
         <tr><th scope="row">Open source</th><td>Yes</td><td>Not listed</td></tr>
       </tbody>
     </table>
-    <p class="note">Cuety’s figures come from Visual Productions’ <a href="https://www.visualproductions.nl/products/lpu2">product page</a>, catalogue and manual, checked on 29 December 2026. “Not listed” means we didn’t find it there.</p>
+    <p class="note">Cuety’s figures come from Visual Productions’ <a href="https://www.visualproductions.nl/products/lpu2">product page</a>, catalogue and manual, checked on 29 December 2026. “Not listed” means we didn’t find it there. Live editing is from our own work with the LPU.</p>
   </div>
 </section>
 
