@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How WCUE LED works</title>
+<meta name="description" content="WCUE LED sends commands over the network, not light data. The show runs at the lights and stays stable on a bad connection.">
+<meta name="theme-color" content="#0e1116">
+<meta property="og:title" content="How WCUE LED works">
+<meta property="og:description" content="Make and play light shows from your phone, tablet or laptop. Free and open source.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../assets/img/icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="logo" href="../index.html"><img src="../assets/img/logo.svg" alt="WCUE LED" width="156" height="32"></a>
+  <nav aria-label="Main">
+    <a href="../index.html#app">The app</a>
+    <a href="../index.html#box">Hardware</a>
+    <a href="index.html" aria-current="page">How it works</a>
+    <a href="https://github.com/tobios123/wcue">GitHub</a>
+    <a class="btn small" href="../index.html#get">Get the app</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="band page">
+  <div class="wrap">
+    <h1>The show runs at the lights, not over the network</h1>
+    <p class="lead">WCUE LED uses the network to control the show, not to carry it. Your phone says what should happen. The box and the LED screens work out the light themselves, so a poor connection doesn’t make them stutter.</p>
+  </div>
+</section>
+
+<section class="band white">
+  <div class="wrap">
+    <h2>Small commands in, light out</h2>
+    <p class="lead">Only short messages cross the network. The heavy work happens at the end of the line, about 40 times a second.</p>
+    <div class="path">
+      <div class="end"><strong>Your screen</strong><span>You press a button</span></div>
+      <div class="link"><span>A command, over Wi-Fi or cable</span></div>
+      <div class="end"><strong>The box</strong><span>Keeps the show, works out fades, colours and movement</span></div>
+      <div class="link full"><span>DMX, over its own cable</span></div>
+      <div class="end"><strong>Stage lights</strong><span>Moving heads, pars and bars</span></div>
+    </div>
+    <div class="path">
+      <div class="end"><strong>The box</strong><span>Picks the look for the screen</span></div>
+      <div class="link"><span>Which effect and which colours</span></div>
+      <div class="end"><strong>The LED node</strong><span>Draws the effect itself</span></div>
+      <div class="link full"><span>Pixels, over its own wire</span></div>
+      <div class="end"><strong>Pixel screen</strong><span>Strips and matrices</span></div>
+    </div>
+    <p class="key"><i></i>Short messages, only when something changes <i class="full"></i>Constant light data, on its own wire</p>
+  </div>
+</section>
+
+<section class="band dark">
+  <div class="wrap">
+    <h2>What that saves</h2>
+    <p class="lead">Take a screen of 3,000 LEDs showing one effect for a minute, at 40 frames a second.</p>
+    <dl class="load">
+      <div><dt>Streaming every pixel</dt><dd><b style="width:100%"></b><span>about 21.6 MB</span></dd></div>
+      <div><dt>WCUE LED, starting the effect</dt><dd><b style="width:2px"></b><span>one message of about 0.2 kB</span></dd></div>
+    </dl>
+    <p class="fine">Streaming: 3,000 LEDs × 3 colours × 40 frames × 60 seconds, without overhead. WCUE LED also sends small time and status messages every 2 seconds to keep the screens in step.</p>
+  </div>
+</section>
+
+<section class="band white">
+  <div class="wrap">
+    <h2>When the connection drops</h2>
+    <dl class="facts light">
+      <div><dt>Your phone loses Wi-Fi</dt><dd>The box plays on. The app keeps trying to come back, and then catches up on what changed.</dd></div>
+      <div><dt>An LED screen loses the box</dt><dd>It keeps playing its last look on its own clock. When the box is back, it gets the current look again.</dd></div>
+      <div><dt>The internet is down</dt><dd>The lights don’t notice. The box brings its own app, so a show never needs the internet.</dd></div>
+      <div><dt>The app closes or the battery dies</dt><dd>The show is on the box. Pick up any other phone, tablet or laptop and carry on.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band pale">
+  <div class="wrap">
+    <h2>What still needs the network</h2>
+    <ul class="plain">
+      <li><strong>New commands.</strong> A button you press while you’re disconnected doesn’t reach the box. For the person running the show, a cable is still the best choice.</li>
+      <li><strong>Sound on LED screens.</strong> The box listens to the music and shares the beat over the network, so sound effects need that link.</li>
+      <li><strong>Art-Net and sACN.</strong> The box can also send these to other equipment. They do stream light data, so give them a cable.</li>
+    </ul>
+    <p class="more"><a href="../index.html#box">See the hardware</a> <a href="https://github.com/tobios123/wcue/blob/main/DLED2_PROTOCOL.md">Read the full protocol</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/img/logo.svg" alt="WCUE LED" width="117" height="24">
+    <p>Open source under the <a href="https://github.com/tobios123/wcue/blob/main/LICENSE">GPL-3.0</a>. Effects and palettes come from <a href="https://github.com/wled/WLED">WLED</a>, lights from <a href="https://github.com/mcallegari/qlcplus">QLC+</a> and the <a href="https://github.com/OpenLightingProject/open-fixture-library">Open Fixture Library</a>. WCUE LED is not made by those projects.</p>
+    <p><a href="https://github.com/tobios123/wcue/issues">Report a problem</a></p>
+  </div>
+</footer>
+</body>
+</html>
