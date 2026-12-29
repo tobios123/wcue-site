@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WCUE LED: play light shows from any screen</title>
+<meta name="description" content="WCUE LED is a free, open-source app to make and play light shows on stage lights and LED screens. For Windows, Android and the browser.">
+<meta name="theme-color" content="#0e1116">
+<meta property="og:title" content="WCUE LED">
+<meta property="og:description" content="Make and play light shows from your phone, tablet or laptop. Free and open source.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="logo" href="#main"><img src="assets/img/logo.svg" alt="WCUE LED" width="156" height="32"></a>
+  <nav aria-label="Main">
+    <a href="#app">The app</a>
+    <a href="#box">The box</a>
+    <a href="https://github.com/tobios123/wcue">GitHub</a>
+    <a class="btn small" href="#get">Get the app</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="intro">
+    <h1>Run your light show from any screen</h1>
+    <p>WCUE LED is a free app to make and play shows on stage lights and LED screens. It runs on Windows, on Android and in the browser.</p>
+  </div>
+
+  <div class="rig">
+    <canvas id="stage" role="img" aria-label="A drawn stage with eight moving lights, a row of floor lights and an LED screen. The buttons below change it."></canvas>
+    <div class="desk" id="desk">
+      <div class="row" role="group" aria-label="Colour" data-k="colour"></div>
+      <div class="row" role="group" aria-label="Effect" data-k="fx"></div>
+      <div class="row" role="group" aria-label="Movement" data-k="move"></div>
+      <div class="master">
+        <label for="level">Intensity</label>
+        <input id="level" type="range" min="0" max="100" value="100">
+        <button id="dark" type="button" aria-pressed="false">BLACKOUT</button>
+      </div>
+    </div>
+    <noscript><p class="note">The stage needs JavaScript to light up.</p></noscript>
+  </div>
+  <p class="note">Go on, press something. This little stage only imitates the app; the real screens are below.</p>
+</section>
+
+<section class="band white" id="app">
+  <div class="wrap">
+    <h2>One button for every look</h2>
+    <p class="lead">Each tile is a playback: a colour, an effect, a position or a whole list of cues. Press it and the lights follow. A page holds 64 of them, with faders and speed knobs underneath.</p>
+    <div class="screens">
+      <img class="wide" src="assets/img/play.webp" width="1920" height="1200" alt="The playback page: a grid of named tiles such as Blue, Sunset, Sparkle and Drums, with eight knobs, faders and flash buttons below.">
+      <img class="tall" src="assets/img/phone.webp" width="780" height="1560" loading="lazy" alt="The same playback page on a phone.">
+    </div>
+  </div>
+</section>
+
+<section class="band dark">
+  <div class="wrap">
+    <div class="shot">
+      <div>
+        <h2>Build a cue by touch</h2>
+        <p>Select lights or groups, pick a colour, slide the faders and press RECORD. Every cue has its own fade, delay and follow, so a whole song can run from one button.</p>
+      </div>
+      <img src="assets/img/edit.webp" width="1920" height="1200" loading="lazy" alt="The edit page with three cues, 32 selected lights, colour buttons and a fader for every function.">
+    </div>
+    <div class="shot flip">
+      <div>
+        <h2>More than 200 effects, ready to use</h2>
+        <p>WLED’s effects, for strips, screens and sound, also run on ordinary stage lights: each lamp becomes a pixel. Colour them with one of 73 WLED palettes or make your own.</p>
+      </div>
+      <img src="assets/img/effects.webp" width="1920" height="1200" loading="lazy" alt="The effects page: a searchable grid of effects, with one effect chosen and its controls on the right.">
+    </div>
+    <div class="shot">
+      <div>
+        <h2>Colours that match across lights</h2>
+        <p>Pick a colour once and each light mixes it with what it has: RGB, white, amber, UV or a colour wheel. The page shows what every light is really sending.</p>
+      </div>
+      <img src="assets/img/colour.webp" width="1920" height="1200" loading="lazy" alt="The colour page with a colour wheel, faders, the result per light and a list of palettes.">
+    </div>
+    <div class="shot flip">
+      <div>
+        <h2>Aim once, use it everywhere</h2>
+        <p>Store where your moving heads point, such as the stage, the drums or the crowd, and call it back in any cue. Add a circle, an eight or a ballyhoo on top.</p>
+      </div>
+      <img src="assets/img/pos.webp" width="1920" height="1200" loading="lazy" alt="The positions page with five stored positions, an aiming pad and position effects.">
+    </div>
+  </div>
+</section>
+
+<section class="band blue">
+  <div class="wrap">
+    <h2>Made for the person at the desk, and for everyone else</h2>
+    <dl class="facts">
+      <div><dt>2,298 lights known</dt><dd>The built-in library covers 212 makers. Is yours missing? Import its GDTF file.</dd></div>
+      <div><dt>No box needed to start</dt><dd>The Windows and Android apps have a box built in, so you can make a show at home and load it on the real one later.</dd></div>
+      <div><dt>Everyone sees the same</dt><dd>Use a phone, a tablet and a laptop together. A change on one shows up on the others.</dd></div>
+      <div><dt>Safe for the bar staff</dt><dd>End user mode leaves only the play buttons. A PIN keeps the show as you made it.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band white" id="box">
+  <div class="wrap">
+    <h2>The box plays the show by itself</h2>
+    <p class="lead">The app talks to a small box built on an ESP32-S3 board. The box keeps the show and drives the lights, so nothing stops when your phone goes to sleep. It also serves the app to any browser on the network, without internet.</p>
+    <ol class="chain">
+      <li><strong>Your screen</strong><span>Browser, Windows or Android</span></li>
+      <li><strong>The WCUE LED box</strong><span>Keeps and plays the show</span></li>
+      <li><strong>Your lights</strong><span>Over DMX, Art-Net or sACN, plus LED screens on extra ESP32 nodes</span></li>
+    </ol>
+    <div class="build">
+      <div>
+        <h3>Build one yourself</h3>
+        <p>There is no finished box to buy. You need a Waveshare ESP32-S3-ETH board, a 3.3 V RS-485 driver and an XLR connector. A small I2S microphone makes the effects follow the music.</p>
+        <p><a href="https://github.com/tobios123/wcue/blob/main/DLED2_S3_PINS.md">Wiring and parts</a> <a href="https://github.com/tobios123/wcue/blob/main/firmware/dled_box/README.md">Firmware guide</a></p>
+      </div>
+      <table>
+        <tr><th scope="row">DMX</th><td>2 outputs, with RDM</td></tr>
+        <tr><th scope="row">Network</th><td>Art-Net and sACN</td></tr>
+        <tr><th scope="row">Universes</th><td>4</td></tr>
+        <tr><th scope="row">LED types</th><td>WS2812B, WS2815, SK6812, APA102 and more</td></tr>
+        <tr><th scope="row">Remote control</th><td>Art-Net or sACN from another desk</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band amber" id="get">
+  <div class="wrap">
+    <h2>Get WCUE LED</h2>
+    <p class="lead">It’s free. Pick the file for your device on the download page.</p>
+    <div class="gets">
+      <a href="https://github.com/tobios123/wcue/releases/latest"><strong>Windows</strong><span>Unpack and start. It keeps itself up to date.</span></a>
+      <a href="https://github.com/tobios123/wcue/releases/latest"><strong>Android</strong><span>An APK file, for phones and tablets.</span></a>
+      <a href="#box"><strong>Browser</strong><span>Comes from the box. Open its address and play.</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/img/logo.svg" alt="WCUE LED" width="117" height="24">
+    <p>Open source under the <a href="https://github.com/tobios123/wcue/blob/main/LICENSE">GPL-3.0</a>. Effects and palettes come from <a href="https://github.com/wled/WLED">WLED</a>, lights from <a href="https://github.com/mcallegari/qlcplus">QLC+</a> and the <a href="https://github.com/OpenLightingProject/open-fixture-library">Open Fixture Library</a>. WCUE LED is not made by those projects.</p>
+    <p><a href="https://github.com/tobios123/wcue/issues">Report a problem</a></p>
+  </div>
+</footer>
+<script src="assets/stage.js"></script>
+</body>
+</html>
