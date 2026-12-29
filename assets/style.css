@@ -38,7 +38,8 @@ nav a:not(.btn):hover{text-decoration:underline}
 .white{background:#fff;color:#14171c;color-scheme:light}
 .pale{background:#eceff3;color:#14171c;color-scheme:light}
 .why h2{max-width:22ch;font-size:clamp(30px,4.2vw,56px)}.why .lead{font-size:clamp(18px,1.6vw,21px);color:#3c434e}
-.renders{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;margin:clamp(20px,3vw,36px) 0 0}.renders img{width:100%;height:auto}.renders figcaption{grid-column:1/-1;color:#5b636f;font-size:.9rem}
+.renders{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 20px;margin-top:clamp(20px,3vw,36px)}.renders figure{margin:0}.renders img{width:100%;height:auto}.renders figcaption{text-align:center;font-weight:600}.renders p{grid-column:1/-1;margin-top:10px;color:#5b636f;font-size:.9rem}
+.compare th{width:auto}.compare{margin-top:clamp(24px,3vw,40px);table-layout:fixed}.compare th,.compare td{padding:13px 16px 13px 0;text-align:left;vertical-align:top;border-top:1px solid #cdd3db}.compare thead th,.compare thead td{border-top:0;font-size:1.1rem}.compare thead th:nth-child(2){box-shadow:inset 0 -3px var(--blue)}.compare td:nth-child(2){font-weight:600}.note{margin-top:20px;max-width:70ch;color:#5b636f;font-size:.9rem}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:clamp(32px,4vw,56px)}
 .pair div{border-top:3px solid var(--blue);padding-top:20px}.pair div+div{border-color:var(--amber)}.pair p{margin-top:10px;color:#3c434e}
 .dark{background:#1f2126}

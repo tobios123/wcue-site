@@ -124,15 +124,16 @@
 <section class="band white" id="box">
   <div class="wrap">
     <h2>The box plays the show by itself</h2>
-    <p class="lead">The app talks to a small box built on an ESP32-S3 board. The box keeps the show and drives the lights, so nothing stops when your phone goes to sleep. It also serves the app to any browser on the network, without internet.</p>
+    <p class="lead">The app talks to a small box built on an ESP32-S3 board. The box keeps the show and drives the lights, so nothing stops when your phone goes to sleep. It also serves the app to any browser on the network, without internet. That’s how you use it on an iPhone or iPad: there’s nothing to install.</p>
     <p class="more"><a href="how-it-works/index.html">Why it stays stable on a bad connection</a></p>
-    <figure class="renders">
-      <img src="assets/img/box-front.webp" width="1400" height="940" loading="lazy" alt="Front of the WCUE LED box: a line-in jack, a network and USB socket, and two 3-pin DMX sockets.">
-      <img src="assets/img/box-back.webp" width="1400" height="940" loading="lazy" alt="Back of the box: two cable glands for mains power in and out, and a cover over the SD card.">
-      <figcaption>Front and back of the box. These are 3D renders of the design, not photos.</figcaption>
-    </figure>
+    <div class="renders">
+      <figure><img src="assets/img/box-front.webp" width="1400" height="940" loading="lazy" alt="Front of the WCUE LED box: a line-in jack, a network and USB socket, and two 3-pin DMX sockets."><figcaption>Front</figcaption></figure>
+      <figure><img src="assets/img/box-back-powercon.webp" width="1400" height="940" loading="lazy" alt="Back of the box with a blue powerCON socket for mains in, a grey one for mains out, and a cover over the SD card."><figcaption>Back, with powerCON sockets</figcaption></figure>
+      <figure><img src="assets/img/box-back.webp" width="1400" height="940" loading="lazy" alt="Back of the box with two cable glands for mains in and out, and a cover over the SD card."><figcaption>Back, with cable glands</figcaption></figure>
+      <p>These are 3D renders of the design, not photos.</p>
+    </div>
     <ol class="chain">
-      <li><strong>Your screen</strong><span>Browser, Windows or Android</span></li>
+      <li><strong>Your screen</strong><span>Windows or Android app, or the browser on an iPhone, iPad or Mac</span></li>
       <li><strong>The WCUE LED box</strong><span>Keeps and plays the show</span></li>
       <li><strong>Your lights</strong><span>Over DMX, Art-Net or sACN, plus LED screens on extra ESP32 nodes</span></li>
     </ol>
@@ -155,6 +156,30 @@
   </div>
 </section>
 
+<section class="band pale" id="compare">
+  <div class="wrap">
+    <h2>Next to Cuety</h2>
+    <p class="lead">If you know Cuety, you’ll feel at home. Here’s what WCUE LED adds, and where Cuety has more.</p>
+    <table class="compare">
+      <thead><tr><td></td><th scope="col">WCUE LED</th><th scope="col">Cuety with LPU-2</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">DMX outputs</th><td>2</td><td>1</td></tr>
+        <tr><th scope="row">Universes</th><td>4</td><td>1</td></tr>
+        <tr><th scope="row">Fixtures</th><td>64 a page, up to 10 pages</td><td>64</td></tr>
+        <tr><th scope="row">Playbacks</th><td>64 a page, up to 10 pages</td><td>64</td></tr>
+        <tr><th scope="row">RDM</th><td>Yes</td><td>Not listed</td></tr>
+        <tr><th scope="row">LED screens</th><td>Yes, with WLED’s 1D, 2D and sound effects</td><td>Not listed</td></tr>
+        <tr><th scope="row">Art-Net and sACN out</th><td>Yes</td><td>Yes</td></tr>
+        <tr><th scope="row">Fixture library</th><td>2,298 lights, still growing</td><td>More than 5,000 files</td></tr>
+        <tr><th scope="row">Apps</th><td>Windows, Android and any browser</td><td>iOS, Android, Windows, macOS and Ubuntu</td></tr>
+        <tr><th scope="row">Control from other systems</th><td>Art-Net, sACN and an open protocol</td><td>OSC, TCP, UDP and HTTP</td></tr>
+        <tr><th scope="row">Open source</th><td>Yes</td><td>Not listed</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Cuety’s figures come from Visual Productions’ <a href="https://www.visualproductions.nl/products/lpu2">product page</a>, catalogue and manual, checked on 29 December 2026. “Not listed” means we didn’t find it there.</p>
+  </div>
+</section>
+
 <section class="band get" id="get">
   <div class="wrap">
     <h2>Get WCUE LED</h2>
@@ -162,7 +187,7 @@
     <div class="gets">
       <a href="https://github.com/tobios123/wcue/releases/latest"><strong>Windows</strong><span>Unpack and start. It keeps itself up to date.</span></a>
       <a href="https://github.com/tobios123/wcue/releases/latest"><strong>Android</strong><span>An APK file, for phones and tablets.</span></a>
-      <a href="#box"><strong>Browser</strong><span>Comes from the box. Open its address and play.</span></a>
+      <a href="#box"><strong>Browser</strong><span>For iPhone, iPad, Mac and anything else. It comes from the box: open its address and play.</span></a>
     </div>
   </div>
 </section>
